@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI VivaBot</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="logo">🤖 AI VivaBot</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#viva">Start Viva</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">YOUR SMART VIVA ASSISTANT</span>
+
+            <h1>
+                Prepare for Your Viva
+                <span>with AI</span>
+            </h1>
+
+            <p>
+                Practice viva questions, improve your knowledge
+                and build confidence with your personal AI assistant.
+            </p>
+
+            <a href="#viva" class="start-btn">
+                Start Your Viva →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="robot">🤖</div>
+
+            <h3>Meet Your AI Examiner!</h3>
+
+            <p>Learn. Practice. Improve.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>Why Choose AI VivaBot?</h2>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <span>📚</span>
+                <h3>Subject Based</h3>
+                <p>Practice questions from different subjects.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>💬</span>
+                <h3>Interactive Chat</h3>
+                <p>Answer questions through a chatbot.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🏆</span>
+                <h3>Get Feedback</h3>
+                <p>Check your answers and improve your skills.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Viva Section -->
+    <section class="viva" id="viva">
+
+        <h2>Ready to Start Your Viva?</h2>
+
+        <p>Select your subject and begin your practice.</p>
+
+        <!-- Subject Selection -->
+        <select id="subject">
+
+            <option value="">Select Your Subject</option>
+
+            <option value="Java">Java</option>
+
+            <option value="Python">Python</option>
+
+            <option value="DBMS">DBMS</option>
+
+            <option value="Operating Systems">
+                Operating Systems
+            </option>
+
+        </select>
+
+        <!-- Start Button -->
+        <button class="start-btn" onclick="startViva()">
+            Start Practice →
+        </button>
+
+
+        <!-- Chat Container -->
+        <div id="chat-container" class="chat-container">
+
+            <!-- Progress Text -->
+            <div id="progress-text" class="progress-text">
+                Questions Completed: 0 of 5
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+
+                <div id="progress-fill" class="progress-fill"></div>
+
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="chat-box" class="chat-box"></div>
+
+
+            <!-- Answer Input -->
+            <div class="chat-input">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Type your answer..."
+                    autocomplete="off"
+                >
+
+                <button onclick="sendAnswer()">
+                    Send
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 AI VivaBot | Smart Viva Preparation Assistant</p>
+
+    </footer>
+
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
